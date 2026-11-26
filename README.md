@@ -1,15 +1,15 @@
 <!-- Cabeçalho animado -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,50:0A6ED1,100:1BB3A9&height=210&section=header&text=Julio%20Cruz&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Computer%20Engineer%20%C2%B7%20SAP%20Business%20One%20Consultant%20%26%20QA&descSize=17&descAlignY=56&animation=fadeIn" alt="Julio Cruz" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,50:0A6ED1,100:1BB3A9&height=210&section=header&text=Julio%20Cruz&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Engenheiro%20de%20Computa%C3%A7%C3%A3o%20%C2%B7%20SAP%20Business%20One%20%26%20QA&descSize=16&descAlignY=56&animation=fadeIn" alt="Julio Cruz" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=0A6ED1&center=true&vCenter=true&width=640&lines=SAP+Business+One+%7C+Farm4All+Sementeira+%7C+B1ACM+%7C+WMS;SQL+Server+%26+SAP+HANA+%7C+C%23+%26+Quality+Assurance+(QA);Agribusiness+ERP+workflows+%2C+DET+documentation+%26+validation;ESP32+%26+WT32-ETH01+%7C+SNMP+%26+Zabbix+infrastructure+monitoring;Computer+Engineering+(IFMT)+%26+AI+Software+Dev+(UFSCar)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=0A6ED1&center=true&vCenter=true&width=640&lines=Consultor+T%C3%A9cnico+SAP+Business+One+(Pleno)+%26+QA;Agroneg%C3%B3cio+%C2%B7+Farm4All+Sementeira+%C2%B7+B1ACM+%C2%B7+WMS;SQL+Server+%C2%B7+SAP+HANA+%C2%B7+C%23+%C2%B7+Especifica%C3%A7%C3%A3o+T%C3%A9cnica+(DET);ESP32+%C2%B7+WT32-ETH01+%C2%B7+SNMP+%C2%B7+Zabbix;Engenharia+de+Computa%C3%A7%C3%A3o+(IFMT)+%C2%B7+IA+em+Software+(UFSCar)" alt="Type SVG" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Juliomarti"><img src="https://img.shields.io/badge/GitHub-Juliomarti-0A2540?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://juliomarti.github.io"><img src="https://img.shields.io/badge/Portfolio-juliomarti.github.io-1BB3A9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://juliomarti.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-juliomarti.github.io-1BB3A9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
   <a href="http://lattes.cnpq.br/8709864071233336"><img src="https://img.shields.io/badge/Curr%C3%ADculo-Lattes-0A6ED1?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Currículo Lattes" /></a>
 </p>
 
@@ -17,16 +17,16 @@
 
 ## 👋 Sobre mim
 
-Engenheiro de Computação formado pelo **IFMT** e pós-graduando em **Desenvolvimento de Software com Inteligência Artificial** pela **UFSCar**. Atuo como **Consultor Técnico SAP Business One (Pleno) e Analista de QA** na **Liberali**, com foco em soluções corporativas para o agronegócio.
+Engenheiro de Computação formado pelo **IFMT** e pós-graduando em **Desenvolvimento de Software com Inteligência Artificial** pela **UFSCar**. Atuo como **Consultor Técnico SAP Business One (Pleno) e Analista de QA** na **Liberali**, com foco em soluções e qualidade para o agronegócio.
 
-- 🌾 Atuação em add-ons e processos do agronegócio (**Farm4All Sementeira**, **B1ACM**, **WMS**), análise de regras de negócio, especificação técnica (**DET**) e garantia de qualidade (**QA**).
+- 🌾 Atuação em add-ons e fluxos do agronegócio (**Farm4All Sementeira**, **B1ACM**, **WMS**), análise de regras de negócio, documentação técnica (**DET**) e garantia de qualidade (**QA**).
 - 🗄️ Consultas, validações e conferência de dados em **SQL Server** e **SAP HANA**, além de investigação e manutenção em **C#**.
-- 📡 Pesquisa e projetos práticos em **sistemas embarcados (ESP32 / WT32-ETH01)**, **SNMP** e **Zabbix** para monitoramento de infraestrutura.
+- 📡 Projetos práticos e pesquisa em **sistemas embarcados (ESP32 / WT32-ETH01)**, **SNMP** e **Zabbix** para monitoramento de infraestrutura.
 - 🌐 Portfólio web completo disponível em **[juliomarti.github.io](https://juliomarti.github.io)**.
 
 ---
 
-## 🎯 Destaques
+## 🎯 Destaque
 
 Pontos críticos de operação, qualidade e infraestrutura onde atuo no dia a dia:
 
@@ -35,14 +35,14 @@ Pontos críticos de operação, qualidade e infraestrutura onde atuo no dia a di
     <td width="50%" valign="top">
       <h4>🌾 SAP Business One, Agronegócio &amp; QA</h4>
       <ul>
-        <li><b>Regras de negócio &amp; add-ons:</b> análise funcional e técnica em fluxos de sementes e operações do agronegócio (<b>Farm4All Sementeira</b>, <b>B1ACM</b>, <b>WMS</b>).</li>
-        <li><b>Qualidade &amp; documentação:</b> elaboração de <b>DET</b>, validação de cenários de teste (<b>QA</b>), análise de divergências e apoio a entregas.</li>
+        <li><b>Regras de negócio &amp; add-ons:</b> análise funcional e técnica em rotinas operacionais e de sementes (<b>Farm4All Sementeira</b>, <b>B1ACM</b>, <b>WMS</b>).</li>
+        <li><b>Qualidade &amp; documentação:</b> especificação técnica (<b>DET</b>), validação de cenários de teste (<b>QA</b>), investigação de divergências e apoio a entregas.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h4>🗄️ Dados, Código &amp; Infraestrutura</h4>
       <ul>
-        <li><b>Banco de dados &amp; C#:</b> consultas em <b>SQL Server</b> e <b>SAP HANA</b> e depuração de rotinas em <b>C#</b>.</li>
+        <li><b>Banco de dados &amp; C#:</b> consultas em <b>SQL Server</b> e <b>SAP HANA</b> e depuração/manutenção em <b>C#</b>.</li>
         <li><b>IoT &amp; monitoramento:</b> telemetria com <b>ESP32</b> e <b>WT32-ETH01</b>, integração <b>SNMP</b> com <b>Zabbix</b> e publicação nos anais do <b>WorkIF</b>.</li>
       </ul>
     </td>
@@ -54,10 +54,10 @@ Pontos críticos de operação, qualidade e infraestrutura onde atuo no dia a di
 ## 🧰 Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,git,github,linux,ubuntu,vscode,windows&perline=8" alt="Stack icons" />
+  <img src="https://skillicons.dev/icons?i=cs,cpp,git,github,linux,ubuntu,vscode,windows&perline=8" alt="Stack" />
 </p>
 
-<h4 align="center">ERP, Dados &amp; QA</h4>
+<h4 align="center">SAP, Dados &amp; QA</h4>
 
 <p align="center">
   <img src="https://img.shields.io/badge/SAP_Business_One-0A6ED1?style=flat-square&logo=sap&logoColor=white" alt="SAP Business One" />
@@ -81,19 +81,19 @@ Pontos críticos de operação, qualidade e infraestrutura onde atuo no dia a di
 
 ---
 
-## 🚀 Frentes & Projetos
+## 🚀 Projetos e frentes
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <h4>🌱 Agronegócio no SAP B1</h4>
       <sub>Farm4All Sementeira · B1ACM · WMS</sub><br/><br/>
-      Atuação em processos, validações de regras de negócio, documentação técnica (DET) e garantia de qualidade (QA) para operações agrícolas e de sementes.
+      Atuação em fluxos de sementes e agronegócio, validação funcional e de qualidade (QA), especificação técnica (DET) e apoio em rotinas de negócio.
     </td>
     <td width="33%" valign="top">
       <h4>📡 Telemetria &amp; SNMP</h4>
       <sub>ESP32 · WT32-ETH01 · Zabbix</sub><br/><br/>
-      Monitoramento ambiental e de infraestrutura de TI integrando microcontroladores, sensores e protocolo SNMP ao Zabbix para acompanhamento contínuo.
+      Monitoramento de temperatura, umidade e infraestrutura de rede integrando microcontroladores e protocolo SNMP ao Zabbix.
     </td>
     <td width="33%" valign="top">
       <h4>🔬 Pesquisa &amp; IA Aplicada</h4>
@@ -108,15 +108,15 @@ Pontos críticos de operação, qualidade e infraestrutura onde atuo no dia a di
 ## 📊 Contribuições
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Juliomarti&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=0A6ED1&icon_color=1BB3A9&text_color=C9D1D9&locale=pt-br" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=Juliomarti&hide_border=true&background=0D1117&ring=0A6ED1&fire=1BB3A9&currStreakLabel=0A6ED1&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D&locale=pt_BR" alt="Contribution streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Juliomarti&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=0A6ED1&icon_color=1BB3A9&text_color=C9D1D9&locale=pt-br" alt="Estatísticas" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=Juliomarti&hide_border=true&background=0D1117&ring=0A6ED1&fire=1BB3A9&currStreakLabel=0A6ED1&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D&locale=pt_BR" alt="Sequência de contribuições" />
 </p>
 
 ---
 
 ## 🤝 Vamos conversar
 
-Aberto a trocas técnicas e oportunidades em **SAP Business One, QA, Engenharia de Software, dados, IoT/infraestrutura e pesquisa**.
+Aberto a trocas técnicas e oportunidades em **SAP Business One, QA, engenharia de software, dados, IoT/infraestrutura e pesquisa**.
 
 <p align="center">
   <a href="https://juliomarti.github.io"><img src="https://img.shields.io/badge/Acessar_Portf%C3%B3lio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar Portfólio" /></a>
