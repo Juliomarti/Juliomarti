@@ -1,34 +1,7 @@
 <div align="center">
 
-<table width="100%" bgcolor="#0b132b" border="1" cellpadding="16" cellspacing="0">
-  <tr>
-    <td align="center" width="28%" bgcolor="#111d3a">
-      <pre><code>
-   .-------------------.
-   |  .-------------.  |
-   |  |  &gt;_ JULIO    |  |
-   |  |  CRUZ_      |  |
-   |  '-------------'  |
-   '---------.---------'
-             |
-        .----+----.
-       /___________\
-      '-------------'
-      </code></pre>
-      <sub><b>SYSTEM READY • ENG. COMPUTAÇÃO</b></sub>
-    </td>
-    <td width="72%" bgcolor="#0b132b">
-      <font color="#00e5ff"><b>// PERFIL TÉCNICO &amp; ATUAÇÃO</b></font><br/><br/>
-      <font color="#ffffff"><b>JULIO CRUZ</b></font><br/>
-      <font color="#cbd5e1">Consultor SAP Business One (Pleno) &amp; QA • Sistemas Embarcados, Redes &amp; IoT</font><br/><br/>
-      <font color="#94a3b8">
-        Foco em soluções corporativas para o agronegócio (SAP B1, SQL, C#, QA) e monitoramento de infraestrutura com ESP32, WT32-ETH01, SNMP e Zabbix.
-      </font>
-    </td>
-  </tr>
-</table>
-
-<br/>
+# JULIO CRUZ
+**Engenheiro de Computação • Consultor SAP Business One (Pleno) & QA**
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&pause=1200&color=0284C7&center=true&vCenter=true&width=580&lines=SAP+Business+One+%7C+Farm4All+Sementeira+%7C+B1ACM;SQL+Server+%26+SAP+HANA+%7C+C%23+%26+Qualidade+(QA);IoT+%7C+ESP32+%26+WT32-ETH01+%7C+SNMP+%26+Zabbix)](https://git.io/typing-svg)
 
