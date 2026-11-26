@@ -1,13 +1,11 @@
 <!-- Cabeçalho animado -->
 <!-- Cabeçalho animado -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,50:0A6ED1,100:1BB3A9&height=210&section=header&text=Julio%20Cruz&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Engenheiro%20de%20Computa%C3%A7%C3%A3o%20%C2%B7%20SAP%20Business%20One%20%26%20QA&descSize=16&descAlignY=56&animation=fadeIn" alt="Julio Cruz" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,50:0A6ED1,100:1BB3A9&height=210&section=header&text=Julio%20Cruz%20Martins&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=8%20anos%20aprendendo%2C%20ensinando%20e%20criando%20solu%C3%A7%C3%B5es&descSize=16&descAlignY=56&animation=fadeIn" alt="Julio da Cruz Martins" />
 </p>
-
 <p align="center">
-  <img src="https://flagcdn.com/20x15/br.png" width="20" height="15" alt="BR" /> <b>Português</b> &nbsp;·&nbsp; <a href="https://juliomarti.github.io"><img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US" /> Portfólio Web</a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=0A6ED1&center=true&vCenter=true&width=640&lines=Consultor+T%C3%A9cnico+SAP+Business+One+(Pleno)+%26+QA;Agroneg%C3%B3cio+%C2%B7+Farm4All+Sementeira+%C2%B7+B1ACM+%C2%B7+WMS;SQL+Server+%C2%B7+SAP+HANA+%C2%B7+C%23+%C2%B7+Especifica%C3%A7%C3%A3o+T%C3%A9cnica+(DET);ESP32+%C2%B7+WT32-ETH01+%C2%B7+SNMP+%C2%B7+Zabbix;Engenharia+de+Computa%C3%A7%C3%A3o+(IFMT)+%C2%B7+IA+em+Software+(UFSCar)" alt="Type SVG" />
 </p>
-
 <p align="center">
   <a href="https://github.com/Juliomarti"><img src="https://img.shields.io/badge/GitHub-Juliomarti-0A2540?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://juliomarti.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-juliomarti.github.io-1BB3A9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
