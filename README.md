@@ -1,6 +1,32 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&pause=1400&color=10B981&center=true&vCenter=true&width=540&height=65&lines=JULIO+CRUZ;Engenheiro+de+Computa%C3%A7%C3%A3o;Consultor+SAP+B1+%26+QA)](https://git.io/typing-svg)
+<table width="100%" bgcolor="#0b132b" border="1" cellpadding="16" cellspacing="0">
+  <tr>
+    <td align="center" width="28%" bgcolor="#111d3a">
+      <pre><code>
+   .-------------------.
+   |  .-------------.  |
+   |  |  &gt;_ JULIO    |  |
+   |  |  CRUZ_      |  |
+   |  '-------------'  |
+   '---------.---------'
+             |
+        .----+----.
+       /___________\
+      '-------------'
+      </code></pre>
+      <sub><b>SYSTEM READY • ENG. COMPUTAÇÃO</b></sub>
+    </td>
+    <td width="72%" bgcolor="#0b132b">
+      <font color="#00e5ff"><b>// PERFIL TÉCNICO &amp; ATUAÇÃO</b></font><br/><br/>
+      <font color="#ffffff"><b>JULIO CRUZ</b></font><br/>
+      <font color="#cbd5e1">Consultor SAP Business One (Pleno) &amp; QA • Sistemas Embarcados, Redes &amp; IoT</font><br/><br/>
+      <font color="#94a3b8">
+        Foco em soluções corporativas para o agronegócio (SAP B1, SQL, C#, QA) e monitoramento de infraestrutura com ESP32, WT32-ETH01, SNMP e Zabbix.
+      </font>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
