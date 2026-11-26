@@ -1,14 +1,15 @@
 <div align="center">
 
-# Julio Cruz
-**Engenheiro de Computação • Consultor SAP Business One (Pleno) & QA**
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1200&color=0284C7&center=true&vCenter=true&width=600&lines=SAP+Business+One+%7C+Farm4All+Sementeira+%7C+B1ACM;SQL+Server+%26+SAP+HANA+%7C+C%23+%26+QA;IoT+%7C+ESP32+%26+WT32-ETH01+%7C+SNMP+%26+Zabbix)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&pause=1400&color=10B981&center=true&vCenter=true&width=540&height=65&lines=JULIO+CRUZ;Engenheiro+de+Computa%C3%A7%C3%A3o;Consultor+SAP+B1+%26+QA)](https://git.io/typing-svg)
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Juliomarti-181717?style=for-the-badge&logo=github)](https://github.com/Juliomarti)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Web-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://juliomarti.github.io)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&pause=1200&color=0284C7&center=true&vCenter=true&width=580&lines=SAP+Business+One+%7C+Farm4All+Sementeira+%7C+B1ACM;SQL+Server+%26+SAP+HANA+%7C+C%23+%26+Qualidade+(QA);IoT+%7C+ESP32+%26+WT32-ETH01+%7C+SNMP+%26+Zabbix)](https://git.io/typing-svg)
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Juliomarti-111827?style=for-the-badge&logo=github)](https://github.com/Juliomarti)
+[![Portfólio Web](https://img.shields.io/badge/Portf%C3%B3lio-Web-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://juliomarti.github.io)
 [![Lattes](https://img.shields.io/badge/Curr%C3%ADculo-Lattes-1E3A8A?style=for-the-badge)](http://lattes.cnpq.br/8709864071233336)
 
 </div>
@@ -22,39 +23,55 @@ Engenheiro de Computação formado pelo **IFMT** e pós-graduando em **Desenvolv
 * 🌾 Atuação em add-ons e processos do agronegócio (**Farm4All Sementeira**, **B1ACM**, **WMS**), análise de regras de negócio, documentação técnica (**DET**) e garantia de qualidade (**QA**).
 * 🗄️ Consultas, procedimentos e validação de dados em **SQL Server** e **SAP HANA**, além de depuração e manutenção em **C#**.
 * 📡 Pesquisa e projetos práticos em **sistemas embarcados (ESP32 / WT32-ETH01)**, **SNMP** e **Zabbix** para monitoramento de infraestrutura.
-* 🌐 Portfólio web completo disponível em: [juliomarti.github.io](https://juliomarti.github.io)
+* 🌐 Portfólio web completo disponível em: **[juliomarti.github.io](https://juliomarti.github.io)**.
 
 ---
 
-## 🎯 Destaque
+## ⚡ Painel Interativo de Especialidades
 
-| Área | Atuação e entregas |
+<details>
+<summary><b>🌾 ERP SAP Business One, Agronegócio & QA (clique para expandir)</b></summary>
+<br/>
+
+* **Ecossistema & Add-ons:** Experiência prática em fluxos operacionais e regras de negócio para o agronegócio (**Farm4All Sementeira**, **B1ACM**, **WMS**).
+* **Qualidade & Documentação:** Elaboração de especificações técnicas (**DET**), validação de cenários de teste (**QA**), análise de divergências e apoio a implantações.
+* **Dados & Código:** Escrita e otimização de consultas **SQL** (*SQL Server* / *SAP HANA*) e investigação/depuração em **C#**.
+
+</details>
+
+<details>
+<summary><b>📡 Sistemas Embarcados, Redes, IoT & Pesquisa (clique para expandir)</b></summary>
+<br/>
+
+* **Monitoramento de Infraestrutura:** Prototipagem com **ESP32** e **WT32-ETH01**, sensores ambientais e integração via **SNMP** com **Zabbix**.
+* **Produção Acadêmica:** Coautoria em artigo publicado nos anais do **WorkIF** sobre monitoramento acústico em salas de aula, além de pesquisa aplicada em telemetria de infraestrutura.
+
+</details>
+
+<details>
+<summary><b>🎓 Formação & Trajetória (clique para expandir)</b></summary>
+<br/>
+
+* **Pós-Graduação:** Especialização em Desenvolvimento de Software com Inteligência Artificial — **UFSCar**.
+* **Graduação:** Bacharelado em Engenharia de Computação — **IFMT**.
+* **Experiência Prévia:** Atuação em suporte de infraestrutura de TI e redes na **SECEL-MT** e apoio técnico operacional na **Polícia Civil - MT**.
+
+</details>
+
+---
+
+## 🛠️ Stack Tecnológica
+
+| Categoria | Tecnologias & Ferramentas |
 | :--- | :--- |
-| **ERP & Agronegócio (SAP B1)** | • Diagnóstico de divergências funcionais e técnicas em rotinas operacionais.<br>• Validação de cenários (QA), especificações técnicas (DET) e consultas de conferência de dados. |
-| **Infraestrutura, Redes & Pesquisa** | • Telemetria ambiental de infraestrutura via **ESP32/WT32-ETH01**, **SNMP** e **Zabbix**.<br>• Coautoria em publicação nos anais do **WorkIF** sobre monitoramento acústico em salas de aula. |
+| **ERP & Dados** | ![SAP Business One](https://img.shields.io/badge/SAP%20B1-0FAAFF?style=flat-square&logo=sap&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![SAP HANA](https://img.shields.io/badge/SAP%20HANA-008FD3?style=flat-square&logo=sap&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
+| **Embarcados & Redes** | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=flat-square&logo=zabbix&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
 ---
 
-## 🛠️ Stack
+## 💬 Contato
 
-**ERP & Banco de Dados**
-![SAP Business One](https://img.shields.io/badge/SAP%20Business%20One-0FAAFF?style=flat-square&logo=sap&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![SAP HANA](https://img.shields.io/badge/SAP%20HANA-008FD3?style=flat-square&logo=sap&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-
-**IoT, Sistemas Embarcados & Monitoramento**
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=flat-square&logo=zabbix&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-## 💬 Vamos conversar
-
-Disponível para troca técnica sobre **SAP Business One**, **QA**, **Engenharia de Software**, **IoT/Redes** e **pesquisa acadêmica**.
-
-* 📍 Cuiabá, Mato Grosso — Brasil
-* 🔗 GitHub: [github.com/Juliomarti](https://github.com/Juliomarti)
-* 🎓 Lattes: [lattes.cnpq.br/8709864071233336](http://lattes.cnpq.br/8709864071233336)
+* 📍 **Localização:** Cuiabá, Mato Grosso — Brasil
+* 🌐 **Site Pessoal:** [juliomarti.github.io](https://juliomarti.github.io)
+* 💻 **GitHub:** [github.com/Juliomarti](https://github.com/Juliomarti)
+* 📚 **Currículo Lattes:** [lattes.cnpq.br/8709864071233336](http://lattes.cnpq.br/8709864071233336)
